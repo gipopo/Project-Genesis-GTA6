@@ -266,16 +266,6 @@ Nenhum arquivo original do GTA VI é distribuído neste repositório.
 
 As dependências de terceiros permanecem sujeitas às suas respectivas licenças.
 
----
-
-## ⭐ Apoie o projeto
-
-Se você gostou do PROJECT GENESIS, deixe uma estrela neste repositório.
-
-Seu apoio ajuda o projeto a alcançar novos jogadores, crescer dentro da comunidade e incentivar o desenvolvimento de novas possibilidades.
-
-Do FiveM ao GTA VI. Uma nova geração, um novo desafio, a mesma paixão por desenvolver.
-
 LEGAL DISCLAIMER
 
 Project Genesis is an independent, non-commercial project developed for offline single-player experimentation.
@@ -289,6 +279,17 @@ Project Genesis does not distribute or provide access to original GTA VI game fi
 Users must comply with applicable laws and software license agreements.
 
 Created by John (Loki), independent Brazilian developer.
+
+---
+
+## ⭐ Apoie o projeto
+
+Se você gostou do PROJECT GENESIS, deixe uma estrela neste repositório.
+
+Seu apoio ajuda o projeto a alcançar novos jogadores, crescer dentro da comunidade e incentivar o desenvolvimento de novas possibilidades.
+
+Do FiveM ao GTA VI. Uma nova geração, um novo desafio, a mesma paixão por desenvolver.
+
 ---
 
 # PROJECT GENESIS
