@@ -276,6 +276,19 @@ Seu apoio ajuda o projeto a alcançar novos jogadores, crescer dentro da comunid
 
 Do FiveM ao GTA VI. Uma nova geração, um novo desafio, a mesma paixão por desenvolver.
 
+LEGAL DISCLAIMER
+
+Project Genesis is an independent, non-commercial project developed for offline single-player experimentation.
+
+This project is not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive.
+
+All third-party trademarks and intellectual property belong to their respective owners.
+
+Project Genesis does not distribute or provide access to original GTA VI game files, unauthorized game copies, or copyrighted game assets.
+
+Users must comply with applicable laws and software license agreements.
+
+Created by John (Loki), independent Brazilian developer.
 ---
 
 # PROJECT GENESIS
