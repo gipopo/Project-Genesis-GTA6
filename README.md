@@ -145,4 +145,7 @@ Desenvolvimento independente brasileiro 🇧🇷 · John (Loki)
 
 ⭐ Se gostou do projeto, deixe uma estrela no repositório!
 
+Quer ajudar no projeto? Me pague um café 
+Pix: riolargo21@gmail.com - ( Nubank ) 
+
 </div>
