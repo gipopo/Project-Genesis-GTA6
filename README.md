@@ -91,20 +91,11 @@ Baixe o pacote `PROJECT_GENESIS_V2.0.0_FINAL_SOURCE.zip` na seção **Releases**
 ### Atualização de uma instalação existente
 
 1. Feche o jogo e os launchers.
-2. Extraia o ZIP e abra o PowerShell na pasta `project_genesis_v200`.
-3. Confira se o jogo utiliza o caminho esperado pelo instalador: `%USERPROFILE%\Downloads\vodka-win64\mods`. Caso contrário, ajuste a variável `$Mods` em `INSTALL_UPDATE.ps1` para a sua instalação.
-4. Execute:
+2. Extraia o ZIP
+3. Confira se o jogo utiliza o caminho esperado pelo instalador: `%USERPROFILE%\Downloads\vodka-win64\mods`. Caso contrário, procure pela pasta variável ` mods ` do launcher
+4. copie e cole os 2 arquivos que voce baixou ` ProjectJL.asi ` e ` ViceHook.dll ` a pasta também não esquece. Cole dentro da pasta ` mod ` do launcher, execute o launcher do GTA 6 , dentro do game Aperte F6 para abrir o menu, e F7 para cancelar qualquer cheat do menu! 
 
-```powershell
-Set-ExecutionPolicy -Scope Process Bypass -Force
-.\INSTALL_UPDATE.ps1
-```
-
-O instalador compila o ASI, verifica a versão e cria um backup antes da substituição. Ele atualiza apenas `ProjectJL.asi`, preservando o ViceHook e as texturas já instaladas.
-
-### Primeira instalação
-
-Com o ViceHook 0.6.1 já instalado e o jogo fechado, execute `BUILD_PROJECT_JL.ps1` na pasta extraída. Copie o arquivo `dist\ProjectJL.asi` e a pasta `dist\GenesisHUD` para a pasta `mods` do jogo. Não substitua indiscriminadamente arquivos do port ou o ViceHook de uma versão incompatível. Consulte o `README.txt` incluído no pacote para detalhes técnicos.
+Se divirta=se, e use com moderação !
 
 ## ⌨️ Controles
 
