@@ -1,307 +1,157 @@
-# 🔴 PROJECT GENESIS — GTA VI MOD MENU
+[README.md](https://github.com/user-attachments/files/36288820/README.md)
+<div align="center">
 
-**VERSION 1.0 PREMIUM | C++ | STORY MODE**
+# 🔴 PROJECT GENESIS — GTA VI
 
-**Created by John (Loki) 🇧🇷**
+### V2.0.0 FINAL EDITION
 
----
+**Desenvolvido por John (Loki) 🇧🇷**
 
-## 🚀 Uma nova geração de possibilidades
-
-O PROJECT GENESIS nasceu com um propósito: proporcionar mais liberdade, diversão e controle para quem joga GTA VI.
-
-Desenvolvido em C++, utilizando o ViceHook SDK, o Genesis combina uma interface premium, identidade visual exclusiva e funcionalidades que permitem ao jogador explorar o universo de GTA VI de uma maneira diferente.
-
-Cada etapa do projeto foi desenvolvida progressivamente, passando por testes dentro do jogo, correções, melhorias de desempenho e estabilidade.
-
-O Genesis não nasceu simplesmente para ser mais um Mod Menu. Nasceu da paixão por desenvolver, superar limitações e transformar ideias em realidade.
+![Versão](https://img.shields.io/badge/Vers%C3%A3o-2.0.0-ED1635?style=for-the-badge)
+![Linguagem](https://img.shields.io/badge/C%2B%2B-C%2B%2B17-444444?style=for-the-badge)
+![SDK](https://img.shields.io/badge/ViceHook-0.6.1-444444?style=for-the-badge)
+![Modo](https://img.shields.io/badge/Modo-Hist%C3%B3ria%20Offline-ED1635?style=for-the-badge)
 
 **Seu jogo. Sua experiência. Suas possibilidades.**
 
----
-
-## 👨‍💻 Sobre o criador
-
-Meu nome é **John**, mais conhecido na comunidade como **Loki**. Sou um desenvolvedor brasileiro apaixonado por programação, tecnologia, jogos e desenvolvimento de sistemas personalizados.
-
-Minha trajetória ganhou força dentro da comunidade FiveM, trabalhando na criação de scripts, conversão de frameworks, desenvolvimento de interfaces e implementação de sistemas exclusivos para servidores de GTA RP.
-
-Durante essa caminhada, trabalhei em projetos envolvendo:
-
-- Criação de scripts personalizados para FiveM.
-- Conversão de scripts QBCore para Creative/vRP.
-- Desenvolvimento de sistemas de economia e inventário.
-- Sistemas avançados de corridas e drift.
-- Personalização e controle de veículos.
-- Desenvolvimento de painéis administrativos.
-- Inteligência artificial aplicada a NPCs.
-- Sistemas de eventos dinâmicos.
-- Otimização de recursos e servidores.
-- Desenvolvimento de interfaces modernas.
-- Integração de APIs, SDKs e bancos de dados.
-
-### Tecnologias e conhecimentos
-
-- C++
-- Lua
-- JavaScript
-- HTML5
-- CSS3
-- SQL
-- MariaDB
-- Creative/vRP
-- QBCore
-- FiveM
-- Game Modding
-- Desenvolvimento de interfaces
-- Integração de sistemas
-
-Sempre fui movido pela curiosidade de descobrir como as coisas funcionam. Acredito que desenvolver vai muito além de escrever código: é ter criatividade, persistência e coragem para enfrentar novos desafios.
-
-Com o avanço da comunidade de modding de GTA VI, decidi iniciar uma nova etapa da minha trajetória.
-
-Assim nasceu o PROJECT GENESIS, um projeto brasileiro independente que busca deixar sua marca desde os primeiros momentos dessa nova geração de modding.
-
-**Não quero apenas acompanhar a evolução dos jogos. Quero fazer parte dela.**
+</div>
 
 ---
 
-## 🎮 Funcionalidades do Project Genesis
+## 🚀 Uma nova etapa do Genesis
 
-### 👤 Jogador
+O PROJECT GENESIS nasceu da minha vontade de explorar o potencial do GTA VI e construir algo próprio para a comunidade de modding. O que começou como um menu simples evoluiu para um projeto independente em C++, com interface personalizada, recursos de exploração e ferramentas de controle do modo história.
 
-- God Mode.
-- Vida infinita.
-- Colete infinito, quando equipado.
-- Estamina infinita.
-- Nunca procurado.
+A versão **2.0.0 Final Edition** representa o encerramento deste ciclo de desenvolvimento. Depois de várias atualizações, concentrei os esforços em revisar o código, corrigir comportamentos inconsistentes e reduzir o trabalho desnecessário durante o jogo, preservando os recursos das versões anteriores.
 
-### 💰 Dinheiro
+Mais do que adicionar opções, a prioridade desta versão foi oferecer uma base mais organizada, leve e estável.
 
-- Adicionar \$250.000.
-- Adicionar \$500.000.
-- Adicionar \$1.000.000.
-- Consultar saldo atual.
+## 📦 O Genesis em números
 
-Os valores estão sujeitos aos limites internos do jogo.
+| Recurso | V2.0.0 |
+| :--- | ---: |
+| Abas do menu | 10 |
+| Entradas do menu | 67 |
+| Modelos-base no catálogo de veículos | 327 |
+| Categorias de veículos | 15 |
+| Limite configurável de NPCs no WALL | 50 |
+| Arquivos de testes aprovados em ambiente simulado | 15 |
+| Texturas originais preservadas | 22 |
 
-### 🔫 Armas
+## ⚡ Novidades da atualização 2.0
 
-- Receber pistola.
-- Receber todas as armas disponíveis no catálogo.
-- Munição infinita.
-- Sem necessidade de recarregar.
-- Redução de recuo visual experimental.
+- Interface estática e modo leve permanente, sem animações desnecessárias.
+- Organização e alinhamento das dez abas.
+- Projeção do WALL atualizada a cada frame para acompanhar os movimentos da câmera.
+- Telemetria dos NPCs distribuída em lotes de até oito por frame quando o limite é superior a 16.
+- Cache de índices dos ossos, posições e cálculos gráficos do FOV.
+- Fila de comandos protegida e processada na rotina do jogo.
+- Prioridade para o reset de emergência pelo F7.
+- Melhor tratamento de transições, trocas de personagem e de veículo.
+- Controle de solicitações de dinheiro, armas e spawn para evitar duplicações acidentais.
+- Compilação otimizada e instalador com backup, verificação de integridade e rollback em caso de falha.
 
-### 🎯 Assistência de mira
+## 🎮 Funcionalidades
 
-- Assistência de mira para NPCs hostis.
-- Seleção entre cabeça e peito.
-- Campo de visão ajustável.
-- Controle de suavidade.
-- Verificação de visibilidade.
-- Filtro de NPCs aliados.
-- Assistência durante a mira.
+| Aba | Recursos |
+| :--- | :--- |
+| **Jogador** | Invencibilidade, vida, colete, estamina, controle de procurado e Modo Anjo para a reputação dos protagonistas. |
+| **Dinheiro** | Solicitações de dinheiro em parcelas com confirmação de saldo. |
+| **Armas** | Entrega de armas, munição infinita e ajuste experimental de recuo visual. |
+| **Aimbot / NPCs** | Assistência experimental de mira para NPCs, seleção de cabeça ou peito, FOV, suavidade, distância e diagnóstico. |
+| **Veículos** | Reparo, proteção, velocidade, desbloqueio, opções de acesso e catálogo para spawn. |
+| **Mundo** | Controle de clima, horário, teleporte, favoritos, densidade e NoClip. |
+| **Configurações** | Navegação, controles e reset dos recursos. |
+| **Habilidades** | Bônus temporários de vida, cardio e foco. |
+| **Velocímetro** | HUD personalizado com velocidade, combustível e estado do nitro quando disponível. |
+| **WALL** | Visualização dos NPCs com caixas, linhas, distância, vida, colete, esqueleto e informações de armas. |
 
-Recurso experimental, destinado exclusivamente ao modo história offline.
+### 🚗 Catálogo de veículos
 
-### 🏎️ Veículos
+São 327 modelos-base da build de referência, distribuídos em 15 categorias, incluindo superesportivos, clássicos, motos, utilitários, embarcações e aeronaves. Escolha a categoria, selecione o modelo e confirme o spawn. O catálogo não inclui todos os kits e variantes especiais; alguns modelos exigem condições específicas para criação.
 
-- Reparação instantânea do veículo.
-- Veículo invencível.
-- Aumento de 30% na velocidade máxima.
+### ⛈️ Controle climático
 
-### 🌎 Controle do mundo
+Selecione o clima que deseja e mantenha-o durante a sessão, sem temporizador de expiração. O Genesis utiliza o bloqueio climático e verifica alterações feitas pelo jogo, reaplicando a seleção quando necessário. A opção AUTO devolve o controle ao ciclo natural. Recomendo retornar ao AUTO antes de iniciar missões roteirizadas.
 
-- Alteração de clima.
-- Ensolarado.
-- Nublado.
-- Neblina.
-- Chuva.
-- Tempestade.
-- Controle de horário.
-- Congelamento de horário.
-- Teleporte ao marcador do mapa.
-- Três locais favoritos por sessão.
-- Controle de densidade do trânsito.
-- Controle de densidade de pedestres.
-- Exibição de coordenadas em tempo real.
+### 👁️ WALL / ESP
 
-### ⚙️ Configurações
+Todas as opções visuais são independentes. O limite de NPCs pode ser ajustado entre 4, 8, 12, 16, 24, 32, 40 e 50, com até seis esqueletos simultâneos. O padrão inicial é de oito NPCs para priorizar o desempenho. O resultado depende das entidades carregadas pelo jogo; a leitura de colete, esqueleto e armas continua experimental, e não representa necessariamente todo o inventário de um NPC.
 
-- Informações sobre o projeto.
-- Créditos do desenvolvedor.
-- Informações de compatibilidade.
-- Atalhos do menu.
-- Diagnóstico da versão.
+## 🛠️ Requisitos e instalação
 
----
+- Windows de 64 bits.
+- Ambiente de GTA VI compatível com a build de referência 1.0.2.1.
+- ViceHook SDK 0.6.1 e ViceHook instalado corretamente no ambiente do jogo.
+- Visual Studio ou Build Tools com ferramentas de desenvolvimento C++ (MSVC x64).
+- PowerShell.
 
-## 🎨 Premium Interface
+Baixe o pacote `PROJECT_GENESIS_V2.0.0_FINAL_SOURCE.zip` na seção **Releases** deste repositório. O pacote contém o código-fonte, não um ASI pré-compilado.
 
-O Project Genesis possui uma identidade visual própria, inspirada na atmosfera urbana, cinematográfica e neon de GTA VI.
+### Atualização de uma instalação existente
 
-- Design moderno em vermelho e preto.
-- Interface em português brasileiro.
-- Painéis premium.
-- Indicadores ON/OFF.
-- Navegação intuitiva.
-- Categorias organizadas.
-- Interface integrada ao jogo.
-- Sem necessidade de um instalador externo.
+1. Feche o jogo e os launchers.
+2. Extraia o ZIP e abra o PowerShell na pasta `project_genesis_v200`.
+3. Confira se o jogo utiliza o caminho esperado pelo instalador: `%USERPROFILE%\Downloads\vodka-win64\mods`. Caso contrário, ajuste a variável `$Mods` em `INSTALL_UPDATE.ps1` para a sua instalação.
+4. Execute:
 
-Uma interface desenvolvida para oferecer praticidade sem abandonar a identidade visual.
+```powershell
+Set-ExecutionPolicy -Scope Process Bypass -Force
+.\INSTALL_UPDATE.ps1
+```
 
----
+O instalador compila o ASI, verifica a versão e cria um backup antes da substituição. Ele atualiza apenas `ProjectJL.asi`, preservando o ViceHook e as texturas já instaladas.
 
-## 🛡️ Segurança e estabilidade
+### Primeira instalação
 
-O Project Genesis foi desenvolvido buscando preservar a estabilidade do jogo e minimizar conflitos com outros componentes.
-
-- Verificação de compatibilidade da build.
-- Validação das funções nativas disponíveis.
-- Validação de entidades do jogo.
-- Controle de ativação e desativação de funcionalidades.
-- Sistema de desativação emergencial.
-- Proteções durante o teleporte.
-- Funções contínuas inicialmente desativadas.
-- Nenhuma substituição do executável original do jogo.
-
-Apesar das proteções implementadas, nenhum mod está completamente livre de incompatibilidades ou crashes. Recomendamos manter backups dos salvamentos.
-
----
-
-## 💻 Compatibilidade
-
-| Plataforma | Compatibilidade |
-| --- | --- |
-| VODKA v0.5.5 | Testado |
-| LarpCity | Aguardando validação |
-| Windows x64 | Suportado |
-| ViceHook 0.6.1 | Dependência |
-| GTA VI Build 1.0.2.1 | Build alvo |
-| Story Mode | Suportado |
-| GTA Online | Não suportado |
-
----
-
-## 📥 Instalação
-
-1. Acesse a seção Releases deste repositório.
-2. Baixe a versão mais recente do Project Genesis.
-3. Extraia o arquivo ZIP.
-4. Instale o [ViceHook 0.6.1](https://github.com/0x000NULL/vicehook/releases/tag/v0.6.1), caso ainda não esteja instalado.
-5. Coloque o arquivo `ProjectJL.asi` na pasta `mods`, junto ao `ViceHook.dll`.
-6. Inicie o jogo normalmente no modo história offline.
-7. Pressione **F6** para abrir o menu.
-
-### Arquivos necessários
-
-- `ProjectJL.asi`
-- `ViceHook.dll`
-
-O arquivo `ProjectJL.asi` mantém seu nome original por questões de compatibilidade com as versões anteriores do projeto.
-
-Não é necessário utilizar instaladores externos ou modificar os arquivos originais do GTA VI.
-
----
+Com o ViceHook 0.6.1 já instalado e o jogo fechado, execute `BUILD_PROJECT_JL.ps1` na pasta extraída. Copie o arquivo `dist\ProjectJL.asi` e a pasta `dist\GenesisHUD` para a pasta `mods` do jogo. Não substitua indiscriminadamente arquivos do port ou o ViceHook de uma versão incompatível. Consulte o `README.txt` incluído no pacote para detalhes técnicos.
 
 ## ⌨️ Controles
 
-| Tecla | Função |
-| --- | --- |
-| F6 | Abrir e fechar o menu |
-| F7 | Desativar funções contínuas |
-| ↑ | Navegar para cima |
-| ↓ | Navegar para baixo |
-| → | Acessar categoria |
-| Enter | Selecionar ou ativar |
-| Backspace | Voltar |
-| ESC | Fechar ou voltar |
+| Tecla | Ação |
+| :--- | :--- |
+| F6 | Abrir ou fechar o menu |
+| Setas | Navegar e alterar opções |
+| Enter | Confirmar |
+| Esc / Backspace | Voltar |
+| Page Up / Page Down | Avançar ou retroceder dez modelos no catálogo |
+| F7 | Reset de emergência dos recursos ativos |
+
+A navegação por controle depende do reconhecimento dos eventos pelo ViceHook. O F7 não desfaz dinheiro, armas, veículos criados ou reputação já alterada.
+
+## 🔍 Auditoria e transparência
+
+A entrega 2.0 inclui `AUDITORIA_V2.0.0.txt`, `TEST_RESULTS.txt` e a suíte de testes. Os 15 arquivos de testes passaram em ambiente Linux, com C++17 e integrações simuladas. A compilação completa no MSVC e a validação desta versão final no jogo ainda precisam ser realizadas. Não há promessa de ausência de erros ou de ganho específico de FPS.
+
+Para relatar um problema, abra uma **Issue** com a build utilizada, a versão do Genesis, os passos para reproduzir e o trecho relevante de `ViceHook.log` (sem informações pessoais).
+
+## 👨‍💻 Sobre o desenvolvedor
+
+Sou John, conhecido como Loki, desenvolvedor brasileiro independente com experiência na comunidade FiveM, Creative/vRP, QBCore, interfaces e sistemas personalizados. O Genesis é uma extensão dessa trajetória e da minha curiosidade sobre desenvolvimento de jogos e modding.
+
+Obrigado a todos que acompanham o projeto, testam as versões e compartilham sugestões. Cada contribuição ajuda o Genesis a evoluir.
+
+## 🤝 Créditos e referências
+
+- [ViceHook — Ethan Aldrich / 0x000NULL](https://github.com/0x000NULL/vicehook): SDK e referências técnicas.
+- [Kerosene — ACDevkit e colaboradores](https://github.com/ACDevkit/Kerosene): pesquisas comunitárias e catálogo de modelos de veículos.
+- [HexM](https://hexm.net/gta6-bones/): referência de ossos dos personagens.
+- Autores e colaboradores das pesquisas de modding referenciadas nos arquivos de documentação do projeto.
+
+Os avisos de licença e atribuições de terceiros estão incluídos no pacote. GTA VI pertence aos seus respectivos titulares; o Genesis é um projeto independente, sem vínculo oficial com a Rockstar Games ou a Take-Two Interactive.
+
+## ⚠️ Aviso de utilização
+
+Desenvolvido exclusivamente para o modo história offline. Não oferece suporte ao multiplayer. Utilize apenas em um ambiente de jogo obtido legalmente e compatível. Faça backup dos seus saves, teste primeiro em um slot separado e utilize o F7 antes de sair ou recarregar o jogo. Algumas alterações podem afetar o progresso salvo.
 
 ---
 
-## 📋 Histórico de desenvolvimento
+<div align="center">
 
-| Versão | Atualização |
-| --- | --- |
-| 0.1 | Interface inicial e carregamento |
-| 0.2 | Funções do jogador |
-| 0.3 | Dinheiro e armas |
-| 0.4 | Controle de veículos |
-| 0.5 | Assistência de mira |
-| 0.6 | Controle do mundo |
-| 0.6.1 | Correções e refinamento |
-| 1.0 | Project Genesis Premium Edition |
+**PROJECT GENESIS — V2.0.0 FINAL EDITION**
 
-O projeto originalmente começou com o nome PROJECT JL, evoluindo progressivamente até receber sua identidade definitiva: PROJECT GENESIS.
+Desenvolvimento independente brasileiro 🇧🇷 · John (Loki)
 
----
+⭐ Se gostou do projeto, deixe uma estrela no repositório!
 
-## 🤝 Créditos e agradecimentos
-
-**John (Loki)**
-
-Criador e desenvolvedor do PROJECT GENESIS.
-
-Agradecimentos especiais aos desenvolvedores e colaboradores da comunidade de modding, responsáveis pelas ferramentas que possibilitam a criação de novos projetos.
-
-**ViceHook SDK**
-
-[ViceHook — GitHub](https://github.com/0x000NULL/vicehook)
-
-**GTA VI NativeDB**
-
-[GTA VI NativeDB — GitHub](https://github.com/modpapi/scripthook-vi)
-
----
-
-## ⚠️ Aviso legal
-
-O PROJECT GENESIS é um projeto independente, destinado exclusivamente à utilização no modo história offline.
-
-Este projeto não possui vínculo oficial com Rockstar Games, Take-Two Interactive ou seus respectivos parceiros.
-
-Nenhum arquivo original do GTA VI é distribuído neste repositório.
-
-As dependências de terceiros permanecem sujeitas às suas respectivas licenças.
-
-LEGAL DISCLAIMER
-
-Project Genesis is an independent, non-commercial project developed for offline single-player experimentation.
-
-This project is not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive.
-
-All third-party trademarks and intellectual property belong to their respective owners.
-
-Project Genesis does not distribute or provide access to original GTA VI game files, unauthorized game copies, or copyrighted game assets.
-
-Users must comply with applicable laws and software license agreements.
-
-Created by John (Loki), independent Brazilian developer.
-
----
-
-## ⭐ Apoie o projeto
-
-Se você gostou do PROJECT GENESIS, deixe uma estrela neste repositório.
-
-Seu apoio ajuda o projeto a alcançar novos jogadores, crescer dentro da comunidade e incentivar o desenvolvimento de novas possibilidades.
-
-Do FiveM ao GTA VI. Uma nova geração, um novo desafio, a mesma paixão por desenvolver.
-
----
-
-# PROJECT GENESIS
-
-**I DON'T JUST PLAY THE GAME.**
-
-**I CREATE NEW POSSIBILITIES.**
-
-🇧🇷 Desenvolvido no Brasil.
-
-Criado de jogador para jogador.
-
-**CREATED BY JOHN — LOKI**
-
-© 2026 PROJECT GENESIS
+</div>
