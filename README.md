@@ -1,276 +1,348 @@
-[README(1).md](https://github.com/user-attachments/files/36467021/README.1.md)
+[README.md](https://github.com/user-attachments/files/36806503/README.md)
 <div align="center">
 
-<img src="assets/readme/genesis-sunset-banner.png" alt="Project Genesis — Sunset | Criador: John (Loki)" width="100%">
+<img src="assets/readme/genesis-sunset-banner.png" alt="Project Genesis — Sunset Edition | John (Loki)" width="100%">
 
-# PROJECT GENESIS — GTA VI
+# PROJECT GENESIS
+### GTA VI · 4.0.0 — SUNSET EDITION
 
-### 3.0.0 · SUNSET EDITION
+**Mais liberdade. Mais possibilidades. O mesmo espírito do Genesis.**
 
-**Desenvolvido por John (Loki) 🇧🇷**
+Desenvolvido no Brasil por **John (Loki)** 🇧🇷
 
-![Versão 3.0.0](https://img.shields.io/badge/VERS%C3%83O-3.0.0-FF478E?style=for-the-badge)
-![Modo história offline](https://img.shields.io/badge/MODO-HIST%C3%93RIA%20OFFLINE-6135A9?style=for-the-badge)
-![VISE 0.6.2+](https://img.shields.io/badge/VISE-0.6.2%2B-FFAD59?style=for-the-badge)
-![Idioma PT-BR](https://img.shields.io/badge/IDIOMA-PT--BR-24162F?style=for-the-badge)
+![Versão](https://img.shields.io/badge/VERS%C3%83O-4.0.0-FF438D?style=for-the-badge)
+![Edição](https://img.shields.io/badge/EDI%C3%87%C3%83O-SUNSET-FE9B65?style=for-the-badge)
+![Modo](https://img.shields.io/badge/MODO-HIST%C3%93RIA%20OFFLINE-6C398F?style=for-the-badge)
+![C++](https://img.shields.io/badge/C%2B%2B-WINDOWS%20x64-24203B?style=for-the-badge&logo=cplusplus)
+![Gratuito](https://img.shields.io/badge/ACESSO-GRATUITO-FF438D?style=for-the-badge)
 
-**Seu jogo. Sua experiência. Suas possibilidades.**
+[![Baixar Genesis 4.0](https://img.shields.io/badge/BAIXAR%20GENESIS%204.0-GOOGLE%20DRIVE-FF438D?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1TniM_c5EW6LkwfnDE99qpwygS38-yKYF?usp=drive_link)
+[![Baixar VISE](https://img.shields.io/badge/BAIXAR-VISE-FE9B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/letilav0/VISE/releases)
 
-[📥 Baixar o Genesis — Google Drive](https://drive.google.com/file/d/1MZGUkgcsRU_BfQNky3RRlIa-hOlf1VEa/view?usp=drive_link) · [🎮 Funcionalidades](#-funcionalidades) · [🤝 Créditos](#-créditos-e-reconhecimentos)
+[Novidades](#novidades-da-40) · [Funcionalidades](#funcionalidades) · [Instalação](#instalação) · [Controles](#controles) · [Auditoria](#auditoria-e-qualidade) · [Créditos](#créditos)
 
 </div>
 
 ---
 
-## 🌅 Uma nova era para o Project Genesis
+## Bem-vindos à Sunset Edition
 
-O que começou como um pequeno menu para explorar as possibilidades do GTA VI se tornou um projeto muito maior do que eu imaginava. Foram várias noites experimentando, corrigindo, testando ideias e ouvindo quem acompanha o desenvolvimento.
+A 3.0 marcou a identidade do Project Genesis. A **4.0** é a evolução de tudo aquilo que deu certo: uma interface mais limpa, um menu mais leve, sistemas revisados e novas possibilidades de explorar o modo história.
 
-Hoje, tenho o prazer de apresentar a **versão 3.0.0 — Sunset Edition**.
+Foram muitas versões, testes e correções até chegar aqui. A prioridade nesta edição é oferecer uma experiência divertida e organizada, sem abrir mão das funcionalidades que fizeram parte da história do projeto.
 
-O Genesis chega com uma identidade completamente renovada, uma interface tropical original, novas formas de interagir com o mundo e a evolução de tudo o que construímos desde as primeiras versões. A ideia sempre foi a mesma: oferecer mais liberdade para se divertir no modo história, sem perder a personalidade do projeto.
-
-A 3.0.0 reúne as funcionalidades desenvolvidas nas atualizações anteriores e apresenta o novo visual como uma release oficial. Nada de perder as opções que já faziam parte do Genesis.
+O Genesis é um mod menu gratuito, desenvolvido em C++ por um desenvolvedor independente brasileiro, com código-fonte disponibilizado pelo projeto e foco exclusivo no modo história offline.
 
 <div align="center">
-  <img src="assets/readme/genesis-sunset-preview.png" alt="Prévia da interface Project Genesis 3.0.0 com 13 abas e tema tropical Sunset" width="100%">
-  <br>
-  <sub>Prévia visual do layout da 3.0.0 — ilustração da interface, não é uma captura de tela do jogo.</sub>
+
+<img src="assets/readme/genesis-4-sunset-preview.png" alt="Prévia do menu Genesis 4.0 Sunset com navegação lateral, banner tropical e opções reorganizadas" width="100%">
+
+<sub>Prévia do renderizador real da interface 4.0, com dados simulados e fonte substituta. Não é uma captura dentro do jogo.</sub>
+
 </div>
 
-## ✨ O Genesis em números
+| 13 abas | 118 emotes | 327 veículos | 66 suítes |
+| :---: | :---: | :---: | :---: |
+| Menu organizado | Catálogo de danças | Modelos-base cadastrados em 15 categorias | Testes portáteis aprovados |
 
-| Recurso | Sunset Edition |
-| :--- | ---: |
-| Abas organizadas no menu | **13** |
-| Emotes no catálogo | **118** |
-| Modelos-base de veículos | **327** |
-| Categorias de veículos | **15** |
-| Texturas originais do menu e velocímetro | **30** |
-| Suítes de testes portáteis aprovadas | **31** |
+---
 
-> Os números de catálogo representam recursos cadastrados. O resultado no jogo depende da build, das entidades carregadas e da compatibilidade dos componentes.
+## Novidades da 4.0
 
-## 🚀 O que evoluiu até a 3.0
+### Da 3.0 à 4.0 — o que mudou
 
-- **Nova identidade Sunset:** paleta rosa, roxa e laranja, coqueiros, pôr do sol, banner original, navegação lateral reorganizada e melhor aproveitamento do espaço do menu.
-- **Navegação revisada:** a versão 3.0.0 inclui uma camada adicional de bloqueio das ações do jogo enquanto o menu está aberto, para evitar que as setas acionem o celular, radar ou outros comandos concorrentes. O suporte depende dos controles reconhecidos pela build.
-- **Superpoderes e Zaralho:** oito poderes adicionados sobre a base anterior, além de super salto, super velocidade, super soco, tornado e buraco negro.
-- **Menu de danças dedicado:** catálogo de 118 emotes integrado ao Genesis, com músicas, animações e sincronização de NPCs no Modo Festa.
-- **Controle de procurado:** reduzir ou aumentar uma estrela por vez e solicitar seis estrelas, quando suportadas pelo jogo.
-- **Modo Revolta revisado:** novos critérios para incentivar que os pedestres próximos briguem entre si.
-- **Modo Anjo revisado:** restauração periódica da reputação dos dois protagonistas, com verificações e novas tentativas sem depender do nível de procurado.
-- **Distribuição simplificada:** pacote compilado para extrair diretamente no launcher compatível, sem precisar compilar o projeto ou executar um instalador PowerShell do Genesis.
-
-## 🎮 Funcionalidades
-
-Todas as 13 abas em um só menu:
-
-| Aba | O que você encontra |
+| Sistema | Evolução |
 | :--- | :--- |
-| **👤 Jogador** | God Mode, vida, colete, estamina, nunca procurado, Modo Anjo, super salto, super velocidade, No Ragdoll e controle de estrelas. |
-| **⚡ Habilidades** | Recuperação de vida, cardio e foco; bônus temporário de vida máxima e economia de estamina. |
-| **👕 Aparência** | Registro, comparação e diagnóstico da identidade dos protagonistas. A troca visual segue em pesquisa, ainda não disponível. |
-| **💵 Dinheiro** | Adicionar valores de $250.000, $500.000 ou $1.000.000 e consultar o saldo. |
-| **🔫 Armas** | Entrega de armas, munição sem recarga e redução experimental de recuo visual. |
-| **🎯 Aimbot / NPCs** | Assistência experimental de mira exclusivamente para NPCs, FOV, suavidade, alcance, visibilidade e seleção de cabeça ou peito. |
-| **👁️ WALL** | Visualização de NPCs com caixas, linhas, distância, vida, colete, esqueleto e informações de armas. As opções funcionam de forma independente. |
-| **🚗 Veículos** | Reparação, invencibilidade, aumento de velocidade, acesso sem chave, desbloqueio de veículos próximos e catálogo de spawn. Nitro infinito permanece em pesquisa. |
-| **🏎️ Velocímetro** | HUD próprio com velocidade e leituras de combustível e estado do nitro quando disponíveis. |
-| **🌎 Mundo** | Clima, horário, congelamento do horário, teleporte, favoritos, densidade de trânsito e pedestres, coordenadas e NoClip. |
-| **🌪️ Zaralho** | Modo Revolta, pedestres armados, RPG infinito, tornado, buraco negro, super soco e os oito superpoderes. |
-| **🎵 Danças** | 118 emotes, músicas originais, Modo Festa, limite e raio de sincronização de NPCs, volume e parada de dança. |
-| **⚙️ Configurações** | Informações do projeto, atalhos, idioma e diagnóstico da build. |
+| **Interface Sunset** | Identidade tropical original refinada, paleta rosa/roxa/laranja, coqueiros e pôr do sol, janela compacta, navegação lateral reorganizada e melhor legibilidade. |
+| **Layout e navegação** | Espaço reservado para nomes, estados e indicadores de funções; rolagem revisada, contador de itens e rodapé separado. |
+| **Otimização visual** | 22 texturas estáticas de tema, contra 36 no visual anterior da 4.0. Redução de aproximadamente 90% do volume em disco dos arquivos de textura do tema. |
+| **Controles** | Menu principal em **INSERT**; proteção de entrada preservada para reduzir ações concorrentes no jogo. Reset geral movido para Configurações, liberando o F7 para a câmera do jogo. |
+| **Armas** | Catálogo individual por categorias, seleção pelo nome e revisão do processo de entrega ao inventário. |
+| **BuckMe** | Depósitos diretamente na conta bancária digital do personagem, com consulta de saldo e verificações para confirmar a operação. |
+| **Assistência de mira** | Novos ajustes de ponto de mira, suavização, prioridade, FOV, distância, marcador de alvo e proteção de aliados quando reconhecidos. |
+| **Zaralho** | Transformação em ET e vaca, além dos superpoderes já presentes no Genesis; seleção e retorno ao protagonista pelo menu. |
+| **ET livre** | Menos restrições artificiais do próprio menu ao usar a transformação; acesso às funções compatíveis e ao inventário quando permitido pelo jogo. |
+| **Danças** | Sistema integrado da 3.0 preservado: emotes, músicas, Modo Festa, sincronização de NPCs e acesso rápido pelo F12. |
+| **Arquitetura** | Organização interna e revisão da integração com a camada de compatibilidade do VISE. A dependência do VISE permanece. |
+| **Distribuição** | Pacote completo pronto para extrair, com recursos necessários ao Genesis, sem compilação ou instalador próprio. |
 
-### 💥 Superpoderes — vá além do normal
+> A redução de tamanho refere-se aos arquivos de textura do menu, não a um ganho medido de FPS ou de memória. Os recursos compatíveis das versões anteriores foram preservados.
 
-| Poder | Efeito pretendido no modo livre |
+---
+
+## Funcionalidades
+
+### Tudo em um único menu
+
+| Aba | Recursos disponíveis |
 | :--- | :--- |
-| **Super salto** | Saltos extraordinários, com proteção temporária durante a queda até o pouso. |
-| **Super velocidade** | Corrida com alvo de **120 km/h**, usando teclado ou o clique do analógico esquerdo do controle. A velocidade real pode variar. |
-| **Super soco** | Impulso experimental ao acertar socos ou chutes desarmados confirmados. |
-| **Onda de choque** | Uma descarga de força ao redor do personagem. |
-| **Super aterrissagem** | Impacto especial ao aterrissar depois de uma queda. |
+| 👤 **Jogador** | God Mode, vida, colete, estamina, nunca procurado, Modo Anjo, controle de estrelas, super salto, super velocidade e No Ragdoll. |
+| ⚡ **Habilidades** | Recuperar vida, cardio e foco; cardio e foco infinitos; bônus temporários compatíveis. |
+| 👕 **Aparência** | Registro, comparação e diagnóstico de identidade dos protagonistas. |
+| 💳 **Dinheiro** | Depósitos no BuckMe de $250.000, $500.000 ou $1.000.000 e consulta do saldo bancário. |
+| 🔫 **Armas** | Escolha individual de armas por categoria, munição/sem recarga e ajuste experimental de recuo visual. |
+| 🎯 **Aimbot / NPCs** | Assistência de mira experimental para NPCs, com alcance, visibilidade, FOV, suavização, perfis locais e proteção de aliados. |
+| 👁️ **WALL** | Indicadores visuais de NPCs, caixas, linhas, distância, vida, esqueleto e identificação de armas quando disponíveis. |
+| 🚘 **Veículos** | Reparar, invencibilidade, velocidade extra, acesso e desbloqueio de veículos, catálogo com 327 modelos-base. |
+| 🏎️ **Velocímetro** | HUD de velocidade, com combustível e estado do nitro quando reconhecidos. |
+| 🌎 **Mundo** | Clima, horário, congelamento do tempo, teleporte, favoritos, densidade de trânsito e pedestres, coordenadas e NoClip. |
+| 🌪️ **Zaralho** | Transformações, Modo Revolta, pedestres armados, RPG infinito, tornado, buraco negro e superpoderes. |
+| 🎵 **Danças** | Catálogo de 118 emotes, músicas, sincronização de NPCs, Modo Festa, raio, limite e volume. |
+| ⚙️ **Configurações** | Diagnóstico da build, informações do projeto, atalhos e reset geral. |
+
+### Arsenal, BuckMe e exploração
+
+- **Armas por categoria:** pistolas, submetralhadoras, fuzis, escopetas, armas longas e armas brancas, conforme o catálogo e a disponibilidade da build. Escolha a arma desejada individualmente.
+- **BuckMe:** o crédito é direcionado ao banco digital do personagem, não à carteira em dinheiro vivo. A opção de consulta permite acompanhar o saldo.
+- **Veículos:** 327 modelos-base distribuídos em 15 categorias; alguns modelos dependem do conteúdo carregado pelo jogo.
+- **Mundo:** personalize o ambiente, salve lugares favoritos, explore a cidade e controle a densidade da população.
+
+### Superpoderes e Zaralho
+
+| Recurso | Efeito pretendido |
+| :--- | :--- |
+| **Super salto** | Saltos ampliados com proteção temporária durante a queda. |
+| **Super velocidade** | Corrida com alvo de 120 km/h, por teclado ou controle. |
+| **Super soco** | Impulso adicional no contato desarmado reconhecido. |
+| **Onda de choque** | Força ao redor do personagem. |
+| **Super aterrissagem** | Impacto ao pousar após uma queda. |
 | **Telecinese** | Segurar e arremessar entidades elegíveis. |
-| **Super dash** | Impulso rápido na direção da câmera. |
-| **Campo de força** | Afastar entidades próximas com uma área de força. |
-| **Terremoto** | Efeito de tremor e perturbação do ambiente. |
-| **Chuva de meteoros** | Evento experimental de impactos e efeitos ao redor. |
-| **Chuva de carros** | Evento de veículos caindo na área selecionada. |
+| **Super dash** | Impulso na direção da câmera. |
+| **Campo de força** | Afastar entidades próximas. |
+| **Terremoto** | Tremores e efeitos no ambiente. |
+| **Chuva de meteoros e de carros** | Eventos de impacto na região próxima. |
+| **Transformações** | Virar ET ou vaca e retornar ao personagem original. |
 
-Esses poderes são experimentais. Experimente em áreas abertas, fora de missões, e comece com um recurso por vez.
+Os poderes marcados **EXP** dependem da compatibilidade da build. Use-os em áreas abertas, fora de missões. Para as transformações, volte ao protagonista original antes de salvar, iniciar missões ou trocar de personagem.
 
-### 💃 Danças e Modo Festa
+### Danças e Modo Festa
 
-Uma das coisas mais divertidas desta fase do projeto é poder transformar uma rua inteira em uma festa.
+O sistema que marcou a 3.0 continua na 4.0.
 
-O Genesis integra o trabalho do **VI-Emotes v1.1** ao seu próprio menu. A integração reúne as animações corporais, o catálogo, as músicas e a sincronização de pedestres em uma aba exclusiva, mantendo os créditos e a identidade do projeto original.
+O Genesis integra o trabalho do **VI-Emotes v1.1** em uma aba própria. O pacote completo inclui o catálogo de emotes, motor de poses, ponte de integração e os recursos de animação e áudio autorizados para distribuição.
 
-1. Pressione **F6** e vá até **Danças**.
-2. Ative a opção de danças.
-3. Pressione **F12** para acessar a seleção.
-4. Escolha entre os emotes do catálogo.
-5. Ative **Modo Festa** para convidar os NPCs próximos a dançarem e ajuste o raio e o limite.
-6. Controle a música pelo próprio Genesis e use **Parar dança** para encerrar.
+1. Abra o Genesis com **INSERT**.
+2. Entre em **Danças** e habilite o sistema.
+3. Pressione **F12** para acessar rapidamente a seleção de danças.
+4. Escolha seu emote favorito.
+5. Ative o **Modo Festa** para sincronizar os pedestres próximos.
+6. Ajuste o limite de NPCs, o raio e o volume da música.
+7. Use **Parar dança** para encerrar.
 
-Comece com 32 NPCs e um raio de 50 m. O número de pedestres efetivamente sincronizados depende da população carregada, do ambiente e do desempenho do computador.
+O resultado depende das entidades carregadas e do motor de poses. Comece com poucos NPCs e amplie gradualmente.
 
-> O motor original de poses e áudio foi integrado e recompilado para o Genesis. Não é necessário instalar o mod VI-Emotes separadamente quando se utiliza o pacote completo do Genesis. O VISE continua sendo necessário.
+> Não é necessário instalar o VI-Emotes separadamente ao utilizar o pacote completo do Genesis. O VISE continua sendo necessário.
 
-### 🚘 Catálogo, mundo e exploração
+---
 
-Explore a cidade de outra forma: escolha entre **327 modelos-base de veículos**, distribuídos em 15 categorias; altere o clima e o horário, controle a densidade da cidade, marque lugares favoritos ou experimente o NoClip.
+## Instalação
 
-Os veículos do catálogo dependem da disponibilidade na build e nem todas as variantes especiais estão incluídas. Para voltar ao clima natural, selecione **AUTO**.
-
-### 🪽 Modo Anjo
-
-O modo foi revisado para solicitar e verificar a reputação profissional de Jason e Lucia enquanto estiver ativo. Ele não impede o registro de crimes, nem altera automaticamente as estrelas de procurado. O ícone de Diabo pode aparecer temporariamente antes de uma reaplicação da reputação.
-
-A pontuação já aplicada pode persistir no save. Use um slot de teste.
-
-## 📥 Download e instalação
-
-O Genesis 3.0.0 é distribuído em um ZIP com os arquivos compilados e os recursos do mod. O download oficial está hospedado no **Google Drive**. **Não é necessário usar PowerShell, Visual Studio ou um instalador do Genesis.**
-
-<div align="center">
-
-[![Baixar Project Genesis 3.0.0](https://img.shields.io/badge/BAIXAR%20GENESIS%203.0.0-GOOGLE%20DRIVE-FF478E?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1MZGUkgcsRU_BfQNky3RRlIa-hOlf1VEa/view?usp=drive_link)
-
-</div>
-
-### Requisitos
+### 01 · Requisitos
 
 - Windows x64.
-- Ambiente de GTA VI legalmente obtido, compatível com a build de referência **1.0.2.1**.
-- **Vodka 0.7.6+** compatível com a build.
-- **[VISE 0.6.2+](https://github.com/letilav0/VISE/releases)** já instalado, incluindo sua camada oficial de compatibilidade ViceHook.
+- Instalação do jogo legalmente obtida e runner compatível. A build de referência é **1.0.2.1**.
+- VISE com suporte a plugins ASI, scripts Luau e compatibilidade ViceHook. O VISE **0.9.8** foi usado durante o desenvolvimento da linha 4.0; utilize uma versão compatível com seu runner e sua build.
+- Backup dos saves e dos arquivos de mods antes de atualizar.
 
-Versões diferentes do jogo, do launcher ou do VISE podem apresentar incompatibilidades. O Genesis não inclui o jogo, o launcher ou os binários do VISE.
+O Genesis não é um jogo ou launcher e não inclui o runtime do VISE. O suporte de outros runners, como LarpCity, depende da versão e da compatibilidade efetiva das APIs; não há garantia universal.
 
-### Instale em poucos passos
+### 02 · Instale o VISE
+
+<div align="center">
+
+[![VISE — releases oficiais](https://img.shields.io/badge/VISE-DOWNLOAD%20OFICIAL-FE9B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/letilav0/VISE/releases)
+
+[Projeto VISE](https://github.com/letilav0/VISE) · [Documentação de instalação](https://github.com/letilav0/VISE#install-30-seconds)
+
+</div>
 
 1. Feche o jogo e o launcher.
-2. Baixe **`PROJECT_GENESIS_V3.0.0.zip`** pelo [link oficial no Google Drive](https://drive.google.com/file/d/1MZGUkgcsRU_BfQNky3RRlIa-hOlf1VEa/view?usp=drive_link).
-3. Extraia o conteúdo do ZIP diretamente na **pasta principal do Vodka**, a mesma em que se encontra o `vodka.exe`.
-4. Abra o launcher normalmente.
-5. No jogo, pressione **F6** e divirta-se.
+2. Abra a página de releases oficial do VISE.
+3. Baixe o pacote Windows x64, com nome semelhante a `VISE-Runner-Bundle-*-windows-x64.zip`.
+4. Extraia **todo o pacote** em uma pasta temporária.
+5. Execute o instalador oficial `Install-VISE.cmd`.
+6. Escolha a pasta do runner que você realmente utiliza — por exemplo, a pasta que contém `vodka.exe` ou `larp.exe`.
+7. Se o instalador oferecer a escolha de um trainer adicional, selecione **None** (nenhum). O Genesis possui seu próprio menu. Mantenha os componentes do VISE, especialmente a camada de compatibilidade ViceHook e o loader Luau.
+8. Conclua a instalação e confira se os arquivos do VISE aparecem ao lado do executável do runner.
 
-A organização básica deve ficar assim:
+Exemplo para Vodka:
 
 ```text
 vodka-win64/
-├── vodka.exe                     (já existente)
-├── vise_core.dll                 (VISE, já instalado)
-├── ViceHook.dll                  (VISE, já instalado)
-├── xinput1_4.dll                 (VISE, já instalado)
+├── vodka.exe
+├── xinput1_4.dll
+├── vise_core.dll
+├── vise.ini
+├── ViceHook.dll
+├── plugins/
+└── scripts/
+```
+
+Se o seu VISE já estiver instalado e funcionando, não é necessário reinstalar apenas para adicionar o Genesis. Em versões do Vodka com gerenciador de mods integrado, o VISE também pode ser instalado pelo próprio launcher, seguindo as instruções oficiais.
+
+#### Preciso instalar o ViceHook separadamente?
+
+**Não, na configuração recomendada para o Genesis 4.0.** O VISE fornece sua própria camada de compatibilidade com a API ViceHook. Utilize esse conjunto de arquivos compatíveis.
+
+O [ViceHook original](https://github.com/0x000NULL/vicehook) é um projeto independente e merece todo o reconhecimento. Não instale um segundo loader ou outra cópia de `ViceHook.dll` por cima do VISE. Isso pode gerar incompatibilidades.
+
+Referências: [VISE](https://github.com/letilav0/VISE) · [ViceHook](https://github.com/0x000NULL/vicehook) · [Releases ViceHook](https://github.com/0x000NULL/vicehook/releases).
+
+> [!IMPORTANT]
+> Se o menu padrão do VISE e o Genesis estiverem abrindo ao mesmo tempo com INSERT, desative apenas o trainer adicional pelo gerenciador de mods do VISE, ou reinstale-o seguindo a opção oficial sem trainer. Preserve o loader, a compatibilidade ViceHook e os scripts Luau.
+
+### 03 · Instale o Project Genesis 4.0
+
+<div align="center">
+
+[![Genesis 4.0 Sunset — download](https://img.shields.io/badge/GENESIS%204.0%20SUNSET-BAIXAR%20PACOTE%20COMPLETO-FF438D?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1TniM_c5EW6LkwfnDE99qpwygS38-yKYF?usp=drive_link)
+
+</div>
+
+1. Acesse a pasta oficial do Google Drive e baixe o ZIP da 4.0 Sunset, `PROJECT_GENESIS_V4.0.0_SUNSET_FULL.zip`.
+2. Feche completamente o jogo e o launcher.
+3. Se estiver atualizando uma versão antiga, faça backup e retire cópias duplicadas do Genesis e do antigo motor de poses.
+4. Extraia o conteúdo do ZIP diretamente na **pasta principal do runner**, onde está seu executável.
+5. Mantenha a estrutura de pastas. Não extraia tudo dentro de `mods/`.
+6. Abra o launcher normalmente, entre no modo história e pressione **INSERT**.
+
+A instalação do Genesis é simplesmente **baixar, extrair e jogar**. Não é necessário PowerShell, Visual Studio, compilar código ou executar um instalador próprio do Genesis.
+
+#### Estrutura do pacote
+
+```text
+Pasta principal do runner/
 ├── GenesisHUD/
+│   ├── Genesis4/
+│   └── gauge_00.png ... gauge_12.png
 ├── plugins/
 │   ├── ProjectJL.asi
 │   ├── GenesisDanceBridge.asi
-│   ├── GenesisDanceEngine.asi
-│   └── GenesisHUD/
+│   └── GenesisDanceEngine.asi
 ├── scripts/
 │   ├── vi_emotes.luau
 │   ├── lib/
+│   │   ├── vi_emotes_list.luau
+│   │   └── vi_emotes_rdr.luau
 │   └── vi_emotes/
 │       ├── poses/
-│       └── rdr/
-└── mods/
+│       ├── rdr/
+│       └── demais recursos de dança incluídos
+├── licenses/
+├── README_INSTALL.txt
+└── SHA256SUMS.txt
 ```
 
-> [!IMPORTANT]
-> Se você estiver vindo de uma versão antiga, faça backup e retire cópias anteriores de `ProjectJL.asi` e do ViceHook independente de `mods/` antes de abrir o jogo. Não execute o antigo `vi-emotes-pose.asi` junto ao Genesis, nem misture diferentes versões de hooks. Preserve a camada ViceHook oficial do VISE na raiz do launcher.
+Não é necessário copiar uma pasta `mods/` para o Genesis funcionar. Os arquivos do VISE ficam na instalação existente. O pacote não inclui executáveis do jogo, launcher, saves, logs ou outro loader.
 
-## ⌨️ Controles
+> [!TIP]
+> Se houver um `ProjectJL.asi` antigo dentro de `mods/` ou na raiz, retire-o com backup para evitar que outra versão do Genesis seja carregada. Não execute o antigo `vi-emotes-pose.asi` juntamente com o motor integrado. Preserve os demais mods que não conflitam.
 
-| Teclado | Controle (quando reconhecido) | Ação |
-| :--- | :--- | :--- |
-| F6 | — | Abrir ou fechar o menu |
-| Setas | D-pad | Navegar e alterar opções |
-| Enter | A (Xbox) / X (PlayStation) | Confirmar |
-| Esc / Backspace | B (Xbox) / Círculo (PlayStation) | Voltar |
-| Page Up / Page Down | — | Avançar ou voltar dez modelos no catálogo |
-| F7 | — | Reset geral dos recursos ativos |
-| F12 | — | Abrir a seleção de danças, quando habilitada |
-| Shift + WASD | Analógico esquerdo + L3/LS | Super velocidade, quando habilitada |
-| F8 | — | Confirmar o local do tornado ou buraco negro |
-| F9 | LB + RB / L1 + R1 | Acionar poderes selecionados, como onda de choque, telecinese e super dash |
+---
 
-O reset F7 encerra funções ativas, mas não desfaz automaticamente dinheiro, armas, veículos criados ou reputação já modificada.
+## Controles
 
-## 🔬 Transparência e suporte
+| Teclado | Controle compatível | Ação |
+| :---: | :---: | :--- |
+| **INSERT** | — | Abrir/fechar o menu |
+| **↑ ↓ ← →** | D-pad | Navegar e alterar valores |
+| **ENTER** | A / ✕ | Selecionar ou confirmar |
+| **ESC / BACKSPACE** | B / ○ | Voltar |
+| **PAGE UP / PAGE DOWN** | — | Avançar ou retroceder dez itens nos catálogos compatíveis |
+| **F12** | — | Acessar a seleção de danças, quando habilitada |
+| **SHIFT + WASD** | Analógico esquerdo + L3 / LS | Super velocidade, quando habilitada |
+| **F8** | — | Fixar o centro do tornado ou buraco negro |
+| **F9** | LB + RB / L1 + R1 | Acionar poderes selecionados, como onda de choque, telecinese e super dash |
 
-A 3.0.0 preserva a base anterior e inclui uma revisão visual e de navegação. As **31 suítes de testes portáteis** passaram em ambiente de desenvolvimento com simulações e verificações de código. Esses testes não equivalem a um teste completo dentro do GTA VI.
+**Reset geral:** Configurações → Desativar todas as funções. O F7 não é mais usado pelo Genesis, permitindo que o jogo o utilize para a câmera.
 
-- As opções marcadas como **EXP** são experimentais e dependem dos recursos reconhecidos pelo ambiente.
-- A troca de aparência e o nitro infinito permanecem em pesquisa.
-- As opções de invasões de criaturas estão sinalizadas como **EM BREVE** e não podem ser ativadas nesta versão.
-- O menu pode sofrer interferência de outros mods, de versões incompatíveis ou de diferentes configurações de entrada.
+O reset encerra os efeitos ativos, mas não desfaz automaticamente alterações já aplicadas, como dinheiro, armas entregues ou reputação.
 
-Se encontrar algum problema, abra uma [Issue](https://github.com/gipopo/Project-Genesis-GTA6/issues) informando a versão do Genesis, as versões do launcher e do VISE, o que você estava fazendo e, se possível, um pequeno trecho relevante do `vise.log` ou `ViceHook.log` sem informações pessoais.
+---
 
-## 🤝 Créditos e reconhecimentos
+## Auditoria e qualidade
 
-### 🎵 Um agradecimento especial à equipe do VI-Emotes
+A 4.0 Sunset foi revisada com foco na estabilidade da base existente e na separação entre interface e jogabilidade.
 
-Quero deixar um agradecimento enorme ao **[skicarver522 e a todos os colaboradores do VI-Emotes](https://github.com/skicarver522/VI-Emotes)**.
+| Verificação | Resultado do ambiente de desenvolvimento |
+| :--- | :--- |
+| Testes portáteis | **66 suítes aprovadas** |
+| Resoluções simuladas | 1280×720, 1920×1080, 2560×1440, 3440×1440 e 1024×768 |
+| Interface | Limites de desenho, navegação, organização, rolagem, textos e estados |
+| Texturas do tema | 36 → 22; aproximadamente 90% menos bytes em disco |
+| Funcionalidades da base oficial | Comparação de fontes: lógica de jogabilidade preservada na revisão visual Sunset |
+| Integridade da distribuição | Exportador confere plugins, texturas, catálogo, poses e WAV exigidos; gera manifesto SHA-256 |
 
-O trabalho de vocês com animações, motor de poses, áudio, adaptação dos esqueletos e sincronização dos NPCs é uma parte fundamental da experiência de danças que agora está integrada ao Genesis. Essa integração não apaga de forma alguma a autoria do projeto original. Pelo contrário: quero que a comunidade conheça, acompanhe e valorize quem tornou isso possível.
+A auditoria inclui verificações automatizadas e simulações, não uma certificação de funcionamento universal dentro do jogo. O comportamento real depende da build, dos plugins, dos modelos carregados e da configuração do runner.
 
-Um reconhecimento especial também aos criadores e colaboradores do **[Emote Wheel and HUD](https://www.nexusmods.com/reddeadredemption2/mods/11628)** para Red Dead Redemption 2, que serviu de base para os recursos e a conversão de animações do VI-Emotes.
+### O que significa EXP ou N/D?
 
-Se gostarem do sistema de danças, visitem os projetos originais e deixem uma estrela para apoiar o trabalho desses desenvolvedores.
+- **EXP — Experimental:** função disponível para teste, mas que depende de natives, entidades ou condições específicas do jogo.
+- **N/D — Não disponível:** os requisitos da função não foram reconhecidos no ambiente atual.
 
-### 🛠️ Projetos, ferramentas e comunidade
+Se um recurso exibir N/D, não force a ativação. Utilize o diagnóstico da build e confira a compatibilidade dos componentes.
+
+### Encontrou algum problema?
+
+Abra uma [Issue no GitHub](https://github.com/gipopo/Project-Genesis-GTA6/issues), informando a versão do Genesis, runner e VISE, a ação realizada, o comportamento observado e, se possível, um trecho relevante do `vise.log` sem informações pessoais.
+
+---
+
+## Créditos
+
+### Criador
+
+**John (Loki)** 🇧🇷 — criação, desenvolvimento C++, interface, sistemas próprios, integração e manutenção do Project Genesis.
+
+### Um agradecimento especial à equipe VI-Emotes
+
+O sistema de danças é uma das partes mais queridas do Genesis. Ele só foi possível graças ao trabalho de **skicarver522 e de todos os colaboradores do VI-Emotes**, que desenvolveram os recursos de poses, áudio, animações e sincronização.
+
+O reconhecimento é de vocês também. Obrigado por contribuírem com a comunidade e por permitirem que esse trabalho faça parte da experiência do Genesis.
 
 | Projeto / autoria | Contribuição |
 | :--- | :--- |
-| **John (Loki) 🇧🇷** | Criação do Project Genesis, desenvolvimento, interface, recursos próprios e integração das funcionalidades. |
-| [**VI-Emotes — skicarver522 e colaboradores**](https://github.com/skicarver522/VI-Emotes) | Motor original de poses e áudio, catálogo de 118 emotes, animações e sistema de sincronização de NPCs. |
-| [**Emote Wheel and HUD**](https://www.nexusmods.com/reddeadredemption2/mods/11628) | Projeto de origem do catálogo e da base de animações utilizada pelo VI-Emotes. |
-| [**VISE — letilav0 e colaboradores**](https://github.com/letilav0/VISE) | SDK, runtime, suporte Luau e infraestrutura de plugins. |
-| [**ViceHook — Ethan Aldrich / 0x000NULL**](https://github.com/0x000NULL/vicehook) | SDK, documentação e referências técnicas. |
-| [**Kerosene — ACDevkit e colaboradores**](https://github.com/ACDevkit/Kerosene) | Pesquisas comunitárias, referências de natives, modelos de veículos e sistemas do jogo. |
-| [**HexM**](https://hexm.net/gta6-bones/) | Referência de ossos dos personagens. |
-| **Comunidade de modding** | Pesquisas, testes, sugestões e contribuições que ajudam o ecossistema a evoluir. |
+| [VI-Emotes — skicarver522 e colaboradores](https://github.com/skicarver522/VI-Emotes) | Motor de poses e áudio, catálogo, animações e sincronização de NPCs. |
+| [Emote Wheel and HUD](https://www.nexusmods.com/reddeadredemption2/mods/11628) | Referência e origem de recursos de animação utilizados pelo VI-Emotes. |
+| [VISE — letilav0 e colaboradores](https://github.com/letilav0/VISE) | Ecossistema de modding, runtime, SDK, suporte Luau e integração. |
+| [ViceHook — Ethan Aldrich e colaboradores](https://github.com/0x000NULL/vicehook) | API, SDK, documentação e referências técnicas. |
+| [Kerosene — ACDevkit e colaboradores](https://github.com/ACDevkit/Kerosene) | Pesquisa comunitária e referências de modelos e sistemas do jogo. |
+| [HexM](https://hexm.net/gta6-bones/) | Referências de ossos dos personagens. |
+| **Comunidade** | Testes, ideias, feedback e apoio desde as primeiras versões. |
 
-Os avisos de licença de terceiros foram preservados em [docs/credits](docs/credits/). O código do VI-Emotes e do SDK VISE tem suas licenças próprias. A licença MIT do código não concede direitos sobre músicas, imagens ou animações de terceiros; os recursos de mídia distribuídos estão sujeitos às respectivas autorizações e direitos de seus titulares.
+O Genesis é gratuito e tem código-fonte disponibilizado. Cada componente de terceiros conserva sua autoria e sua respectiva licença. Consulte os avisos em `licenses/` do pacote. As licenças de código não concedem automaticamente direitos sobre áudios, imagens ou poses; recursos de mídia estão sujeitos às autorizações e aos direitos dos titulares.
 
-## 🔮 O futuro: Project Genesis 4.0
+Se gostou das danças ou das ferramentas utilizadas, visite os projetos originais e apoie seus criadores.
 
-A 3.0 é um marco para o Genesis, mas está longe de ser o fim.
+---
 
-Já estamos pensando na **4.0**, e podem esperar novas possibilidades, ideias ainda mais malucas, melhorias nos sistemas atuais e surpresas que queremos compartilhar com a comunidade quando estiverem prontas.
+## O próximo capítulo
 
-As invasões continuam marcadas como **EM BREVE** porque queremos dedicar uma atualização futura ao desenvolvimento delas com mais cuidado. Não há data definida; novas funcionalidades serão anunciadas conforme forem desenvolvidas e testadas.
+A 4.0 encerra um ciclo importante do Project Genesis, mas a jornada está longe de acabar. A próxima grande versão, **5.0**, será uma oportunidade para novas ideias, novas possibilidades e muito mais diversão.
 
-Esse projeto cresce junto com vocês. Continuem mandando ideias, mostrando o que fazem no jogo e relatando o que pode melhorar. É muito bom acompanhar até onde conseguimos chegar juntos.
+O mais importante é continuar evoluindo com a comunidade, sem pressa e sem perder aquilo que já funciona. Obrigado a todos que chegaram até aqui, baixaram, testaram e compartilharam o projeto.
 
-## 👨‍💻 Sobre o desenvolvedor
+## Aviso
 
-Sou **John, conhecido como Loki**, desenvolvedor brasileiro independente, com experiência em modding, FiveM, sistemas personalizados e interfaces.
+Project Genesis é um projeto independente da comunidade, destinado exclusivamente ao **modo história offline**. Não há suporte a multiplayer. Faça backup de seus saves e prefira um slot separado ao testar recursos experimentais.
 
-O Project Genesis nasceu da minha curiosidade em entender o jogo e da vontade de construir algo que a comunidade pudesse aproveitar. Obrigado de verdade a cada pessoa que acompanhou as primeiras versões, testou uma atualização ou chegou agora.
-
-**Sejam bem-vindos à Sunset Edition.**
-
-## ⚠️ Aviso
-
-Destinado exclusivamente ao modo história offline. Não oferece suporte a multiplayer. Faça backup dos saves, utilize um slot separado e evite ativar funcionalidades experimentais durante missões roteirizadas.
-
-Project Genesis é um trabalho independente da comunidade, sem vínculo, aprovação ou associação oficial com a Rockstar Games ou a Take-Two Interactive. GTA VI e as marcas e conteúdos de terceiros pertencem aos respectivos titulares.
+Sem associação, aprovação ou vínculo oficial com Rockstar Games ou Take-Two Interactive. GTA VI e os conteúdos de terceiros pertencem aos respectivos titulares.
 
 ---
 
 <div align="center">
 
-**PROJECT GENESIS · 3.0.0 SUNSET EDITION**
+**PROJECT GENESIS · 4.0.0 SUNSET EDITION**
 
-🇧🇷 Desenvolvimento independente brasileiro · **John (Loki)**
+🇧🇷 **From Brazil to the world.**
 
-⭐ Se você gostou do projeto, deixe sua estrela no repositório!
+Criado por **John (Loki)**
 
-**Nos vemos na 4.0. A jornada está só começando. 🌅**
+[![GitHub](https://img.shields.io/badge/PROJECT%20GENESIS-GITHUB-6C398F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gipopo/Project-Genesis-GTA6)
+[![Download](https://img.shields.io/badge/BAIXAR-4.0%20SUNSET-FF438D?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1TniM_c5EW6LkwfnDE99qpwygS38-yKYF?usp=drive_link)
+
+**Gostou? Deixe uma estrela no repositório. Isso ajuda muito o projeto!**
+
+🌅 Nos vemos na 5.0.
 
 </div>
