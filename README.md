@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36806503/README.md)
+[README(2).md](https://github.com/user-attachments/files/36867441/README.2.md)
 <div align="center">
 
 <img src="assets/readme/genesis-sunset-banner.png" alt="Project Genesis — Sunset Edition | John (Loki)" width="100%">
@@ -16,7 +16,7 @@ Desenvolvido no Brasil por **John (Loki)** 🇧🇷
 ![C++](https://img.shields.io/badge/C%2B%2B-WINDOWS%20x64-24203B?style=for-the-badge&logo=cplusplus)
 ![Gratuito](https://img.shields.io/badge/ACESSO-GRATUITO-FF438D?style=for-the-badge)
 
-[![Baixar Genesis 4.0](https://drive.google.com/file/d/18Gjpz-yC64SEuOZGA6r9RJDSEPClcexS/view?usp=drive_link))
+[![Baixar Genesis 4.0](https://img.shields.io/badge/BAIXAR%20GENESIS%204.0-GOOGLE%20DRIVE-FF438D?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/18Gjpz-yC64SEuOZGA6r9RJDSEPClcexS/view)
 [![Baixar VISE](https://img.shields.io/badge/BAIXAR-VISE-FE9B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/letilav0/VISE/releases)
 
 [Novidades](#novidades-da-40) · [Funcionalidades](#funcionalidades) · [Instalação](#instalação) · [Controles](#controles) · [Auditoria](#auditoria-e-qualidade) · [Créditos](#créditos)
@@ -195,11 +195,11 @@ Referências: [VISE](https://github.com/letilav0/VISE) · [ViceHook](https://git
 
 <div align="center">
 
-[![Genesis 4.0 Sunset — download](https://img.shields.io/badge/GENESIS%204.0%20SUNSET-BAIXAR%20PACOTE%20COMPLETO-FF438D?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1TniM_c5EW6LkwfnDE99qpwygS38-yKYF?usp=drive_link)
+[![Genesis 4.0 Sunset — download](https://img.shields.io/badge/GENESIS%204.0%20SUNSET-BAIXAR%20PACOTE%20COMPLETO-FF438D?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/18Gjpz-yC64SEuOZGA6r9RJDSEPClcexS/view)
 
 </div>
 
-1. Acesse a pasta oficial do Google Drive e baixe o ZIP da 4.0 Sunset, `PROJECT_GENESIS_V4.0.0_SUNSET_FULL.zip`.
+1. Acesse o link oficial do Google Drive e baixe o ZIP da 4.0 Sunset, `PROJECT_GENESIS_V4.0.0_SUNSET_FULL.zip`.
 2. Feche completamente o jogo e o launcher.
 3. Se estiver atualizando uma versão antiga, faça backup e retire cópias duplicadas do Genesis e do antigo motor de poses.
 4. Extraia o conteúdo do ZIP diretamente na **pasta principal do runner**, onde está seu executável.
@@ -339,7 +339,7 @@ Sem associação, aprovação ou vínculo oficial com Rockstar Games ou Take-Two
 Criado por **John (Loki)**
 
 [![GitHub](https://img.shields.io/badge/PROJECT%20GENESIS-GITHUB-6C398F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gipopo/Project-Genesis-GTA6)
-[![Download](https://img.shields.io/badge/BAIXAR-4.0%20SUNSET-FF438D?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1TniM_c5EW6LkwfnDE99qpwygS38-yKYF?usp=drive_link)
+[![Download](https://img.shields.io/badge/BAIXAR-4.0%20SUNSET-FF438D?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/18Gjpz-yC64SEuOZGA6r9RJDSEPClcexS/view)
 
 **Gostou? Deixe uma estrela no repositório. Isso ajuda muito o projeto!**
 
