@@ -16,7 +16,7 @@ Desenvolvido no Brasil por **John (Loki)** 🇧🇷
 ![C++](https://img.shields.io/badge/C%2B%2B-WINDOWS%20x64-24203B?style=for-the-badge&logo=cplusplus)
 ![Gratuito](https://img.shields.io/badge/ACESSO-GRATUITO-FF438D?style=for-the-badge)
 
-[![Baixar Genesis 4.0](https://img.shields.io/badge/BAIXAR%20GENESIS%204.0-GOOGLE%20DRIVE-FF438D?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1TniM_c5EW6LkwfnDE99qpwygS38-yKYF?usp=drive_link)
+[![Baixar Genesis 4.0](https://drive.google.com/file/d/18Gjpz-yC64SEuOZGA6r9RJDSEPClcexS/view?usp=drive_link))
 [![Baixar VISE](https://img.shields.io/badge/BAIXAR-VISE-FE9B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/letilav0/VISE/releases)
 
 [Novidades](#novidades-da-40) · [Funcionalidades](#funcionalidades) · [Instalação](#instalação) · [Controles](#controles) · [Auditoria](#auditoria-e-qualidade) · [Créditos](#créditos)
